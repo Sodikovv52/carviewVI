@@ -1,0 +1,8 @@
+obj/
+dist/
+build/
+local/
+__pycache__/
+*.zft
+*.zmt
+*.ctex

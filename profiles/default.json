@@ -1,0 +1,229 @@
+{
+ "shaders": {
+  "glass": ["fa9cc069"],
+  "lens": ["389206d1"],
+  "lamp": ["03b27476"],
+  "selflit": ["5a693bbe"],
+  "wiper": ["bd71bdbf"],
+  "trimcut": ["4d2b05e7", "469ebe36"],
+  "paint": ["4aa38282", "476ac73a"]
+ },
+ "panels": {
+  "0": {"ru": "кузов", "en": "body"},
+  "1": {"ru": "капот", "en": "bonnet"},
+  "2": {"ru": "передний бампер", "en": "front bumper"},
+  "3": {"ru": "задний бампер", "en": "rear bumper"},
+  "4": {"ru": "крыша", "en": "roof"},
+  "5": {"ru": "багажник", "en": "boot"},
+  "59": {"ru": "дверь перед. левая", "en": "front left door"},
+  "60": {"ru": "дверь перед. правая", "en": "front right door"},
+  "61": {"ru": "крыло левое", "en": "left wing"},
+  "62": {"ru": "крыло правое", "en": "right wing"},
+  "63": {"ru": "дверь зад. левая", "en": "rear left door"},
+  "64": {"ru": "дверь зад. правая", "en": "rear right door"},
+  "68": {"ru": "рамки дверей", "en": "door frames"},
+  "69": {"ru": "зеркало", "en": "mirror"},
+  "71": {"ru": "зеркало", "en": "mirror"},
+  "85": {"ru": "торец багажника", "en": "boot edge"},
+  "105": {"ru": "пороги", "en": "sills"},
+  "44": {"ru": "чёрный пластик", "en": "black plastic"}
+ },
+ "paint_panels": [0, 1, 2, 3, 4, 5, 59, 60, 61, 62, 63, 64, 68, 69, 71, 85, 105],
+ "panel_generic": [0, 68],
+ "tones": {
+  "44": [0.045, 0.045, 0.048],
+  "173": [0.05, 0.05, 0.052],
+  "55": [0.055, 0.055, 0.058],
+  "180": [0.06, 0.06, 0.063],
+  "8": [0.03, 0.03, 0.03],
+  "9": [0.1, 0.1, 0.105],
+  "47": [0.075, 0.075, 0.08],
+  "201": [0.03, 0.03, 0.032],
+  "182": [0.1, 0.1, 0.1],
+  "52": [0.35, 0.34, 0.32],
+  "*": [0.12, 0.12, 0.125]
+ },
+ "follow": {
+  "window_lf": "door_dside_f",
+  "window_rf": "door_pside_f",
+  "window_lr": "door_dside_r",
+  "window_rr": "door_pside_r"
+ },
+ "panes": ["window_rf", "window_lr", "windscreen", "windscreen_r", "window_lf", "window_rr"],
+ "movers": {
+  "door_lf": {
+   "title": {"ru": "Дверь перед. левая", "en": "Front left door"},
+   "bones": ["door_dside_f"],
+   "axis": [0, 0, 1],
+   "max": -65
+  },
+  "door_rf": {
+   "title": {"ru": "Дверь перед. правая", "en": "Front right door"},
+   "bones": ["door_pside_f"],
+   "axis": [0, 0, 1],
+   "max": 65
+  },
+  "door_lr": {
+   "title": {"ru": "Дверь зад. левая", "en": "Rear left door"},
+   "bones": ["door_dside_r"],
+   "axis": [0, 0, 1],
+   "max": -65
+  },
+  "door_rr": {
+   "title": {"ru": "Дверь зад. правая", "en": "Rear right door"},
+   "bones": ["door_pside_r"],
+   "axis": [0, 0, 1],
+   "max": 65
+  },
+  "bonnet": {
+   "title": {"ru": "Капот", "en": "Bonnet"},
+   "bones": ["bonnet"],
+   "axis": [1, 0, 0],
+   "max": 50
+  },
+  "boot": {
+   "title": {"ru": "Багажник", "en": "Boot"},
+   "bones": ["boot"],
+   "axis": [1, 0, 0],
+   "max": -75
+  },
+  "window_lf": {
+   "title": {"ru": "Стекло перед. левое", "en": "Front left window"},
+   "bones": ["window_lf"],
+   "move": [0, 0, -0.42]
+  },
+  "window_rf": {
+   "title": {"ru": "Стекло перед. правое", "en": "Front right window"},
+   "bones": ["window_rf"],
+   "move": [0, 0, -0.42]
+  },
+  "window_lr": {
+   "title": {"ru": "Стекло зад. левое", "en": "Rear left window"},
+   "bones": ["window_lr"],
+   "move": [0, 0, -0.38]
+  },
+  "window_rr": {
+   "title": {"ru": "Стекло зад. правое", "en": "Rear right window"},
+   "bones": ["window_rr"],
+   "move": [0, 0, -0.38]
+  },
+  "steer": {
+   "title": {"ru": "Поворот колёс", "en": "Steering"},
+   "bones": ["wheel_turn_lf", "wheel_turn_rf"],
+   "axis": [0, 0, 1],
+   "max": 35,
+   "min": -35
+  }
+ },
+ "lights": {
+  "drl": {
+   "title": {"ru": "ДХО", "en": "DRL"},
+   "bones": [],
+   "color": [1, 0.96, 0.88],
+   "note": {"ru": "самосветящаяся полоса, горит и без фар; яркость решает игра", "en": "self-lit strip, on without headlights; the game decides how bright"}
+  },
+  "head": {
+   "title": {"ru": "Фары", "en": "Headlights"},
+   "bones": ["headlight_l", "headlight_r"],
+   "color": [1, 0.95, 0.85]
+  },
+  "tail": {
+   "title": {"ru": "Габариты", "en": "Tail lights"},
+   "bones": ["taillight_l", "taillight_r", "taillight_m", "taillight_m1", "taillight_m2", "taillight_m3", "taillight_m4", "platelight", "platelight1"],
+   "color": [1, 0.05, 0.03],
+   "needs": "head",
+   "note": {"ru": "горят только при включённых фарах", "en": "on only with the headlights"}
+  },
+  "brake": {
+   "title": {"ru": "Стоп", "en": "Brake"},
+   "bones": ["brakelight_l", "brakelight_r", "brakelight_m"],
+   "color": [1, 0.06, 0.04]
+  },
+  "reverse": {
+   "title": {"ru": "Задний ход", "en": "Reverse"},
+   "bones": ["reversinglight_l", "reversinglight_r", "reversinglight_m", "reversinglight_m1"],
+   "color": [1, 1, 1]
+  },
+  "ind_l": {
+   "title": {"ru": "Поворот влево", "en": "Left indicator"},
+   "bones": ["indicator_lf", "indicator_lr"],
+   "color": [1, 0.5, 0.05],
+   "blink": true
+  },
+  "ind_r": {
+   "title": {"ru": "Поворот вправо", "en": "Right indicator"},
+   "bones": ["indicator_rf", "indicator_rr"],
+   "color": [1, 0.5, 0.05],
+   "blink": true
+  },
+  "siren": {
+   "title": {"ru": "Сирена", "en": "Siren"},
+   "bones": [],
+   "note": {"ru": "темп мигания условный", "en": "the flash rate is a guess"}
+  }
+ },
+ "lamp_groups_outside": ["headlight_l", "headlight_r", "indicator_lf", "indicator_rf", "indicator_lr", "indicator_rr", "taillight_l", "taillight_r", "taillight_m1", "taillight_m2", "brakelight_l", "brakelight_r", "reversinglight_m", "reversinglight_m1", "reversinglight_l", "reversinglight_r", "drlight_lf", "drlight_rf"],
+ "cams": [
+  {
+   "title": {"ru": "Спереди", "en": "Front"},
+   "cam": "0,6.4,1.1,0,0,0.35",
+   "fov": 35
+  },
+  {
+   "title": {"ru": "Сзади", "en": "Rear"},
+   "cam": "0,-6.4,1.1,0,0,0.4",
+   "fov": 35
+  },
+  {
+   "title": {"ru": "Справа", "en": "Right"},
+   "cam": "7,0,0.9,0,0,0.35",
+   "fov": 42
+  },
+  {
+   "title": {"ru": "Слева", "en": "Left"},
+   "cam": "-7,0,0.9,0,0,0.35",
+   "fov": 42
+  },
+  {
+   "title": {"ru": "Крыша сбоку и сверху", "en": "Roof from the side"},
+   "cam": "3.6,-1.6,1.5,0,-0.6,1.0",
+   "fov": 9
+  },
+  {
+   "title": {"ru": "Фара вблизи", "en": "Headlight close-up"},
+   "cam": "1.7,3.6,0.55,0.72,2.2,0.27",
+   "fov": 22
+  },
+  {
+   "title": {"ru": "Снизу под фонарями", "en": "Under the tail lights"},
+   "cam": "0.9,-4.0,0.12,0.45,-2.4,0.42",
+   "fov": 25
+  },
+  {
+   "title": {"ru": "11 метров", "en": "11 metres"},
+   "cam": "5,-9.8,1.6,0,0,0.4",
+   "fov": 24
+  },
+  {
+   "title": {"ru": "Три четверти", "en": "Three quarters"},
+   "cam": "4.2,5.2,1.7,0,0.2,0.35",
+   "fov": 35
+  }
+ ],
+ "distance": {
+  "near_to": 3.5,
+  "mid_to": 30,
+  "far_from": 60
+ },
+ "wheel_radius": 0.36,
+ "variants": {
+  "body": {
+   "title": {"ru": "Только кузов", "en": "Body only"},
+   "parts": []
+  },
+  "all": {
+   "title": {"ru": "Все детали", "en": "All parts"},
+   "parts": ["*"]
+  }
+ }
+}

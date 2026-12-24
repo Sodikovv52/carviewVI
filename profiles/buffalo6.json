@@ -1,0 +1,139 @@
+{
+ "title": "Police Buffalo",
+ "sheets": ["fdd951dcc5317672"],
+ "siren_module": {
+  "size": [0.088, 0.017, 0.021],
+  "bones": ["siren_bumper_r_bar1", "siren_bumper_r_bar2", "siren_bumper_r_bar3", "siren_bumper_r_bar4", "siren_side_l_bar1", "siren_side_l_bar2", "siren_side_l_bar3", "siren_side_r_bar1", "siren_side_r_bar2", "siren_side_r_bar3"],
+  "plate_bones": ["siren_bumper_r_bar1", "siren_bumper_r_bar4"],
+  "left": [0.1, 0.25, 1],
+  "right": [1, 0.06, 0.05]
+ },
+ "plate": {
+  "lo": [-0.22, -2.75, 0.05],
+  "hi": [0.22, -2.45, 0.32],
+  "digits_half_width": 0.125
+ },
+ "cage_names": {
+  "610": {"ru": "багажник", "en": "boot"},
+  "611": {"ru": "багажник", "en": "boot"},
+  "614": {"ru": "багажник", "en": "boot"},
+  "615": {"ru": "багажник", "en": "boot"},
+  "626": {"ru": "багажник", "en": "boot"},
+  "627": {"ru": "багажник", "en": "boot"},
+  "634": {"ru": "багажник", "en": "boot"},
+  "635": {"ru": "багажник", "en": "boot"}
+ },
+ "lights": {
+  "drl": {
+   "title": {"ru": "ДХО", "en": "DRL"},
+   "bones": [],
+   "color": [1, 0.96, 0.88],
+   "note": {"ru": "самосветящаяся полоса, горит и без фар; яркость решает игра", "en": "self-lit strip, on without headlights; the game decides how bright"}
+  },
+  "head": {
+   "title": {"ru": "Фары", "en": "Headlights"},
+   "bones": ["headlight_l", "headlight_r"],
+   "color": [1, 0.95, 0.85]
+  },
+  "tail": {
+   "title": {"ru": "Габариты", "en": "Tail lights"},
+   "bones": ["taillight_l", "taillight_r", "taillight_m", "taillight_m1", "taillight_m2", "taillight_m3", "taillight_m4", "platelight", "platelight1"],
+   "color": [1, 0.05, 0.03],
+   "needs": "head",
+   "note": {"ru": "горят только при включённых фарах", "en": "on only with the headlights"}
+  },
+  "brake": {
+   "title": {"ru": "Стоп", "en": "Brake"},
+   "bones": ["brakelight_l", "brakelight_r", "brakelight_m"],
+   "color": [1, 0.06, 0.04]
+  },
+  "reverse": {
+   "title": {"ru": "Задний ход", "en": "Reverse"},
+   "bones": ["reversinglight_l", "reversinglight_r", "reversinglight_m", "reversinglight_m1"],
+   "color": [1, 1, 1]
+  },
+  "ind_l": {
+   "title": {"ru": "Поворот влево", "en": "Left indicator"},
+   "bones": ["indicator_lf", "indicator_lr"],
+   "color": [1, 0.5, 0.05],
+   "blink": true
+  },
+  "ind_r": {
+   "title": {"ru": "Поворот вправо", "en": "Right indicator"},
+   "bones": ["indicator_rf", "indicator_rr"],
+   "color": [1, 0.5, 0.05],
+   "blink": true
+  },
+  "siren": {
+   "title": {"ru": "Сирена", "en": "Siren"},
+   "bones": [],
+   "note": {"ru": "темп мигания условный", "en": "the flash rate is a guess"},
+   "alternate": [
+    ["brakelight_l", "taillight_l", "siren_bumper_r_bar1", "siren_bumper_r_bar2", "siren_side_l_bar1", "siren_side_l_bar2", "siren_side_l_bar3"],
+    ["brakelight_r", "taillight_r", "siren_bumper_r_bar4", "siren_bumper_r_bar3", "siren_side_r_bar1", "siren_side_r_bar2", "siren_side_r_bar3"]
+   ]
+  }
+ },
+ "variants": {
+  "police1": {
+   "title": {"ru": "Police 1", "en": "Police 1"},
+   "police": true,
+   "parts": ["buffalo6_bullbar_light_03", "buffalo6_bullbar_light_03_sirens_integrated", "buffalo6_bullbar_topbar_sirens_integrated_01", "buffalo6_bullbar_topbar_sirens_integrated_02", "buffalo6_bullbar_topbar_sirens_integrated_03", "buffalo6_bullbar_topbar_lightbar_01", "buffalo6_sign_mesh_police_door_dside_f", "buffalo6_sign_mesh_police_door_pside_f", "buffalo6_sign_mesh_police_bumper_r", "buffalo6_sign_mesh_police_roof"],
+   "manual": ["buffalo6_pol_spotlight_mount", "buffalo6_pol_aerial_mnt_x4", "buffalo6_siren_roofbar1_mount_01", "buffalo6_int_pol_partition_01", "buffalo6_int_pol_f_lightmount_01", "buffalo6_int_pol_r_lightmount_01"],
+   "chance": [],
+   "paint": [0.012, 0.012, 0.014],
+   "tint": 0.8,
+   "unverified": [
+    {"ru": "какая маска из двух похожих", "en": "which of two similar masks is used"},
+    {"ru": "какой номер схемы стоит за пунктом меню: определено по снимкам v78", "en": "which record stands behind the menu entry: told from screenshots"}
+   ],
+   "livery": {
+    "mask": "1401",
+    "layers": [0, 1, 2, 3],
+    "a": [0.02, 0.07, 0.62],
+    "b": [0.8, 0.8, 0.82]
+   }
+  },
+  "police2": {
+   "title": {"ru": "Police 2", "en": "Police 2"},
+   "police": true,
+   "parts": ["buffalo6_int_pol_f_lightmount_01", "buffalo6_int_pol_r_lightmount_01"],
+   "manual": ["buffalo6_pol_spotlight_mount", "buffalo6_pol_aerial_mnt_x4", "buffalo6_int_pol_partition_01"],
+   "chance": [],
+   "paint": [0.012, 0.012, 0.014],
+   "tint": 0.5,
+   "unverified": [
+    {"ru": "схема выбрана по снимкам: без надписей и балки, с антеннами и мигалками у номера", "en": "told from screenshots: no lettering or light bar, aerials and lights by the plate"}
+   ]
+  },
+  "police3": {
+   "title": {"ru": "Police 3", "en": "Police 3"},
+   "police": true,
+   "parts": ["buffalo6_bullbar_light_03", "buffalo6_bullbar_light_03_sirens_integrated", "buffalo6_bullbar_topbar_sirens_integrated_01", "buffalo6_bullbar_topbar_sirens_integrated_02", "buffalo6_bullbar_topbar_sirens_integrated_03", "buffalo6_bullbar_topbar_lightbar_01", "buffalo6_sign_mesh_police_sport_bumper_r", "buffalo6_sign_mesh_police_roof"],
+   "manual": ["buffalo6_pol_spotlight_mount", "buffalo6_pol_aerial_mnt_x4", "buffalo6_siren_roofbar1_mount_01", "buffalo6_int_pol_partition_01"],
+   "chance": [],
+   "paint": [0.012, 0.012, 0.014],
+   "tint": 0.35,
+   "unverified": [
+    {"ru": "схема предположительная", "en": "the record is a guess"},
+    {"ru": "рисунок этой версии (зелёно-оранжевый) в выгруженных масках не найден", "en": "the drawing of this version was not found"}
+   ],
+   "livery": {
+    "mask": null
+   }
+  },
+  "civ1": {
+   "title": {"ru": "Гражданская", "en": "Civilian"},
+   "police": false,
+   "parts": [],
+   "manual": [],
+   "chance": [],
+   "paint": [0.55, 0.56, 0.58],
+   "tint": 0.5,
+   "unverified": [
+    {"ru": "цвет кузова поставлен вручную", "en": "the body colour is set by hand"},
+    {"ru": "набор #1 занесён вручную", "en": "the kit is entered by hand"}
+   ]
+  }
+ }
+}
